@@ -4,7 +4,7 @@ All free Windows downloads of [n-f.pro](https://n-f.pro) in one place – every 
 
 | Tool | Type | Latest | Older versions | Repository | Page |
 |---|---|---|---|---|---|
-| **Abyss** | VST3 effect | [1.0.0](https://github.com/niobiumface/nf-vst-downloads/releases/tag/abyss-v1.0.0) | – | [abyss-vst](https://github.com/niobiumface/abyss-vst) | [n-f.pro](https://n-f.pro/tools/abyss/) |
+| **Abyss** | VST3 effect | [1.0.1](https://github.com/niobiumface/nf-vst-downloads/releases/tag/abyss-v1.0.1) | [1.0.0](https://github.com/niobiumface/nf-vst-downloads/releases/tag/abyss-v1.0.0) | [abyss-vst](https://github.com/niobiumface/abyss-vst) | [n-f.pro](https://n-f.pro/tools/abyss/) |
 | **Boilin'** | VST3 effect | [1.0.0](https://github.com/niobiumface/nf-vst-downloads/releases/tag/boilin-v1.0.0) | – | [Boilin](https://github.com/niobiumface/Boilin) | [n-f.pro](https://n-f.pro/tools/boilin/) |
 | **CUtTA** | VST3 effect | [0.1.0](https://github.com/niobiumface/nf-vst-downloads/releases/tag/cutta-v0.1.0) | – | [cutta-vst](https://github.com/niobiumface/cutta-vst) | [n-f.pro](https://n-f.pro/tools/cutta/) |
 | **Double Up** | VST3 effect | [1.0.0](https://github.com/niobiumface/nf-vst-downloads/releases/tag/double-up-v1.0.0) | – | [double-up-vst](https://github.com/niobiumface/double-up-vst) | [n-f.pro](https://n-f.pro/tools/double-up/) |
