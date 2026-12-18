@@ -27,6 +27,18 @@ All free Windows downloads of [n-f.pro](https://n-f.pro) in one place – every 
 
 When a tool gets an update, the previous version is not removed: it stays here, in the tool's repository and under **Older versions** on its n-f.pro page.
 
+## Screenshots
+
+|   |   |   |
+|---|---|---|
+| <a href="https://github.com/niobiumface/abyss-vst"><img src="docs/screenshots/abyss.png" alt="Abyss" width="260"></a><br>**Abyss** | <a href="https://github.com/niobiumface/Boilin"><img src="docs/screenshots/boilin.png" alt="Boilin'" width="260"></a><br>**Boilin'** | <a href="https://github.com/niobiumface/cutta-vst"><img src="docs/screenshots/cutta.png" alt="CUtTA" width="260"></a><br>**CUtTA** |
+| <a href="https://github.com/niobiumface/double-up-vst"><img src="docs/screenshots/double-up.png" alt="Double Up" width="260"></a><br>**Double Up** | <a href="https://github.com/niobiumface/hydra-vst"><img src="docs/screenshots/hydra.png" alt="Hydra" width="260"></a><br>**Hydra** | <a href="https://github.com/niobiumface/iron-s-vst"><img src="docs/screenshots/irons.png" alt="Iron S" width="260"></a><br>**Iron S** |
+| <a href="https://github.com/niobiumface/kerf-vst"><img src="docs/screenshots/kerf.webp" alt="KERF K-808" width="260"></a><br>**KERF K-808** | <a href="https://github.com/niobiumface/lich-vst"><img src="docs/screenshots/lich.png" alt="Lich" width="260"></a><br>**Lich** | <a href="https://github.com/niobiumface/lofi-maker-pro-vst"><img src="docs/screenshots/lofi-maker-pro.webp" alt="LOFI Maker Pro" width="260"></a><br>**LOFI Maker Pro** |
+| <a href="https://github.com/niobiumface/moth-vst"><img src="docs/screenshots/moth.png" alt="Moth" width="260"></a><br>**Moth** | <a href="https://github.com/niobiumface/obelisk-vst"><img src="docs/screenshots/obelisk.png" alt="Obelisk" width="260"></a><br>**Obelisk** | <a href="https://github.com/niobiumface/omen-vst"><img src="docs/screenshots/omen.png" alt="Omen" width="260"></a><br>**Omen** |
+| <a href="https://github.com/niobiumface/organum-vst"><img src="docs/screenshots/organum.png" alt="Organum" width="260"></a><br>**Organum** | <a href="https://github.com/niobiumface/pyre-vst"><img src="docs/screenshots/pyre.png" alt="Pyre" width="260"></a><br>**Pyre** | <a href="https://github.com/niobiumface/rot-vst"><img src="docs/screenshots/rot.png" alt="Rot" width="260"></a><br>**Rot** |
+| <a href="https://github.com/niobiumface/sub-vst"><img src="docs/screenshots/sub.png" alt="Sub" width="260"></a><br>**Sub** | <a href="https://github.com/niobiumface/seance-vst"><img src="docs/screenshots/seance.png" alt="Séance" width="260"></a><br>**Séance** | <a href="https://github.com/niobiumface/trunk-rattle-vst"><img src="docs/screenshots/trunk-rattle.png" alt="Trunk Rattle" width="260"></a><br>**Trunk Rattle** |
+| <a href="https://github.com/niobiumface/vmc-1-vst"><img src="docs/screenshots/vmc1.webp" alt="VMC-1" width="260"></a><br>**VMC-1** | | |
+
 ## Install
 
 1. Compare the SHA-256 checksum from the release notes: `Get-FileHash .\file.zip` in PowerShell.
